@@ -1,0 +1,68 @@
+export const INDUSTRIES = [
+  {
+    id: 'residential',
+    title: 'Residential Properties',
+    description: 'Appropriate household and shared-property security concepts.',
+    image: '/images/env-residential.webp',
+    alt: 'Modern residential property entrance with visible security camera concept',
+    focus: 'Entrances, gates & shared driveways',
+  },
+  {
+    id: 'retail',
+    title: 'Retail Businesses',
+    description: 'Commercial property and legitimate retail security applications.',
+    image: '/images/env-retail.webp',
+    alt: 'Contemporary retail store interior with planned overhead surveillance',
+    focus: 'Storefronts, sales floors & billing counters',
+  },
+  {
+    id: 'corporate',
+    title: 'Corporate Offices',
+    description: 'Access-management and shared commercial area security concepts.',
+    image: '/images/env-office-reception.webp',
+    alt: 'Modern corporate office reception lobby with access and CCTV infrastructure',
+    focus: 'Reception desks, server rooms & lobbies',
+  },
+  {
+    id: 'education',
+    title: 'Educational Institutions',
+    description:
+      'Appropriate perimeter and shared-space security considerations, with attention to student privacy.',
+    image: '/images/env-education.webp',
+    alt: 'Contemporary university and school campus exterior walkway',
+    focus: 'Campus gates, courtyards & public corridors',
+  },
+  {
+    id: 'hospitality',
+    title: 'Hospitality Businesses',
+    description: 'Suitable public-area security and property-management concepts.',
+    image: '/images/env-hospitality.webp',
+    alt: 'Modern hotel lobby and hospitality entrance space',
+    focus: 'Main lobbies, parking & public entrances',
+  },
+  {
+    id: 'warehouses',
+    title: 'Warehouses',
+    description: 'General property access and commercial security infrastructure.',
+    image: '/images/env-warehouse.webp',
+    alt: 'Clean modern warehouse interior with structured logistics aisles',
+    focus: 'Loading bays, dispatch gates & main aisles',
+  },
+  {
+    id: 'manufacturing',
+    title: 'Manufacturing Facilities',
+    description: 'Appropriate industrial property security concepts.',
+    image: '/images/env-industrial.webp',
+    alt: 'Industrial manufacturing complex exterior and commercial vehicle entrance',
+    focus: 'Perimeter gates, vehicle entries & utility zones',
+  },
+  {
+    id: 'healthcare',
+    title: 'Healthcare Properties',
+    description:
+      'General access and public-area security concepts that respect the privacy of patients and staff.',
+    image: '/images/env-healthcare.webp',
+    alt: 'Clean modern hospital public reception lobby',
+    focus: 'Public entrances, pharmacy queues & lobbies',
+  },
+];

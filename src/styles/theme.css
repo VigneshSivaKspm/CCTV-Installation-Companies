@@ -1,0 +1,136 @@
+:root {
+  /* LEO CCTV & Security Brand Palette */
+  --leo-primary: #373B82;
+  --leo-primary-hover: #2C306D;
+  --leo-secondary: #303847;
+  --leo-cyan: #37C9DD;
+  --leo-violet: #8F9BEB;
+
+  /* Dark Surfaces */
+  --leo-dark-bg: #111622;
+  --leo-dark-panel: #1C2433;
+  --leo-dark-border: rgba(217, 225, 236, 0.12);
+
+  /* Light Surfaces */
+  --leo-bg-main: #F8FAFD;
+  --leo-bg-secondary: #EDF1F7;
+  --leo-bg-pale: #E8EBF9;
+
+  /* Text & Borders */
+  --leo-text-primary: #202837;
+  --leo-text-secondary: #677486;
+  --leo-border: #D9E1EC;
+
+  /* Typography */
+  --font-heading: 'Rajdhani', system-ui, -apple-system, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout Tokens */
+  --container-max: 1440px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* Mandatory Fixed Legendary One Developer Attribution Gradient */
+  --legendary-one-gradient: linear-gradient(
+    90deg,
+    #0066E6 0%,
+    #22C8F4 28%,
+    #65D6B1 55%,
+    #91D66A 78%,
+    #C9EE48 100%
+  );
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-body);
+  color: var(--leo-text-primary);
+  background-color: var(--leo-bg-main);
+  overflow-x: clip;
+}
+
+body {
+  font-family: var(--font-body);
+  overflow-x: clip;
+  margin: 0;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-heading);
+  letter-spacing: -0.01em;
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
+
+/* Responsive section vertical rhythm: 48-72px mobile, 88-120px desktop */
+.section-pad {
+  padding-top: clamp(3rem, 5.5vw, 6.5rem);
+  padding-bottom: clamp(3rem, 5.5vw, 6.5rem);
+}
+
+.container-leo {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1rem, 3vw, 2.5rem);
+  padding-right: clamp(1rem, 3vw, 2.5rem);
+}
+
+/* Subtle architectural grid / network texture */
+.bg-tech-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(55, 201, 221, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(55, 201, 221, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-tech-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(55, 59, 130, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(55, 59, 130, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Accessible focus outlines */
+:focus-visible {
+  outline: 2px solid var(--leo-cyan);
+  outline-offset: 2px;
+}
+
+/* Reusable Legendary One Attribution */
+.legendary-one-link {
+  display: inline-block;
+  color: #65D6B1;
+  background-image: var(--legendary-one-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-decoration: none;
+  font-weight: 700;
+  transition: opacity 0.2s ease, filter 0.2s ease, transform 0.2s ease;
+}
+
+.legendary-one-link:hover {
+  opacity: 0.92;
+  filter: brightness(1.08);
+  text-decoration: underline;
+  text-decoration-color: rgba(101, 214, 177, 0.65);
+  text-underline-offset: 4px;
+}
+
+.legendary-one-link:focus-visible {
+  outline: 2px solid #22C8F4;
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

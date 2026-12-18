@@ -1,0 +1,92 @@
+@keyframes leoFadeRise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes leoImageReveal {
+  from {
+    opacity: 0;
+    transform: scale(1.03);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes leoLineDraw {
+  from {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+.animate-leo-rise {
+  animation: leoFadeRise 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-leo-rise-delay-1 {
+  animation: leoFadeRise 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+}
+
+.animate-leo-rise-delay-2 {
+  animation: leoFadeRise 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+}
+
+.animate-leo-rise-delay-3 {
+  animation: leoFadeRise 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both;
+}
+
+.animate-leo-image {
+  animation: leoImageReveal 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-leo-line {
+  transform-origin: left center;
+  animation: leoLineDraw 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+}
+
+/* Smooth hover zoom for equipment and gallery cards */
+.leo-img-zoom {
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.group:hover .leo-img-zoom {
+  transform: scale(1.035);
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .animate-leo-rise,
+  .animate-leo-rise-delay-1,
+  .animate-leo-rise-delay-2,
+  .animate-leo-rise-delay-3,
+  .animate-leo-image,
+  .animate-leo-line {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .leo-img-zoom,
+  .group:hover .leo-img-zoom {
+    transition: none !important;
+    transform: none !important;
+  }
+
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
